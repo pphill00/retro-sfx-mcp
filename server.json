@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.pphill00/retro-sfx-mcp",
+  "title": "Retro SFX",
+  "description": "Makes 8-bit game sound effects as WAV files, offline, from a kind and a seed.",
+  "repository": {"url": "https://github.com/pphill00/retro-sfx-mcp", "source": "github"},
+  "version": "1.0.0",
+  "packages": [{
+    "registryType": "mcpb",
+    "identifier": "https://github.com/pphill00/retro-sfx-mcp/releases/download/v1.0.0/retro-sfx-mcp.mcpb",
+    "fileSha256": "49849028bbd0bcfefafff6b08586159bfe08ef0296110c1527367e30d9e6e781",
+    "transport": {"type": "stdio"}
+  }]
+}
