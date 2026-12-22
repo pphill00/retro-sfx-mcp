@@ -12,11 +12,17 @@ Listen first: the WAV files are in [samples](samples), and the [free browser ver
 
 You need Python 3.9 or newer. There is nothing to `pip install`.
 
+**Claude Code**, one line in the chat box:
+
+```
+/plugin install retro-sfx --marketplace pphill00/retro-sfx-mcp
+```
+
+**From a clone**
+
 ```
 git clone https://github.com/pphill00/retro-sfx-mcp
 ```
-
-**Claude Code**
 
 ```
 claude mcp add retro-sfx -- python /full/path/to/retro-sfx-mcp/server.py
