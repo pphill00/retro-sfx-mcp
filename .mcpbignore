@@ -3,3 +3,4 @@ samples
 test_server.py
 server.json
 .gitignore
+.claude-plugin

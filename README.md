@@ -18,6 +18,13 @@ You need Python 3.9 or newer. There is nothing to `pip install`.
 /plugin install retro-sfx --marketplace pphill00/retro-sfx-mcp
 ```
 
+That line needs Claude Code 2.1.275 or newer. On an older version, use two lines:
+
+```
+/plugin marketplace add pphill00/retro-sfx-mcp
+/plugin install retro-sfx@retro-sfx
+```
+
 **From a clone**
 
 ```
