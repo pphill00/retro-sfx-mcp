@@ -1,5 +1,7 @@
 # Retro SFX MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-pphill00-retro-sfx-mcp-bd2295ee/badge.svg)](https://www.tensorblock.co/mcp/servers/github-pphill00-retro-sfx-mcp-bd2295ee)
+
 An MCP server that lets your AI assistant make 8-bit game sound effects as WAV files, straight into your project folder.
 
 ![Waveforms of the six sample sounds](samples/waveforms.png)
