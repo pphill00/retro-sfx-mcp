@@ -4,3 +4,4 @@ test_server.py
 server.json
 .gitignore
 .claude-plugin
+.mcp.json

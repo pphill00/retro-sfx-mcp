@@ -5,7 +5,7 @@
   "plugins": [
     {
       "name": "retro-sfx",
-      "source": "./",
+      "source": {"source": "github", "repo": "pphill00/retro-sfx-mcp", "sha": "84c4a4f3fd9a2d2154846e0072780ba61d3fd2d1"},
       "description": "Adds two tools: list the sound kinds, and make one 8-bit sound effect as a WAV file. Needs Python 3.9 or newer.",
       "version": "1.0.0",
       "homepage": "https://github.com/pphill00/retro-sfx-mcp",

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "retro-sfx": {
+      "command": "${RETRO_SFX_PYTHON:-python3}",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/server.py"]
+    }
+  }
+}

@@ -25,6 +25,8 @@ That line needs Claude Code 2.1.275 or newer. On an older version, use two lines
 /plugin install retro-sfx@retro-sfx
 ```
 
+**From another plugin marketplace**: the plugin starts `python3`. On Windows, if only `python` works, set the environment variable `RETRO_SFX_PYTHON` to `python` and restart Claude Code.
+
 **From a clone**
 
 ```

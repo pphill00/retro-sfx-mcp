@@ -1,0 +1,19 @@
+{
+  "name": "retro-sfx",
+  "description": "Makes 8-bit game sound effects as WAV files on your computer. Needs Python 3.9 or newer.",
+  "version": "1.0.0",
+  "author": {
+    "name": "pphill00",
+    "url": "https://github.com/pphill00"
+  },
+  "homepage": "https://github.com/pphill00/retro-sfx-mcp",
+  "repository": "https://github.com/pphill00/retro-sfx-mcp",
+  "license": "MIT",
+  "keywords": [
+    "game-audio",
+    "sound-effects",
+    "8-bit",
+    "gamedev",
+    "mcp"
+  ]
+}
